@@ -9,7 +9,7 @@
 - não precisa entrada e saída
 - converter pra binario dentro do código para saber o modo de endereçamento
 - inicial pode fazer sem flags e fazer com endereçamento direto, depois pensamos no indireto, imediato etc
-- acumulador MOP (acumulador enchedor de linguiça) salva o modo de operação da execução. Modo contínuo, modo contínuo interagindo com a interface ou modo de depuração
+- acumulador MOP salva o modo de operação da execução. Modo contínuo, modo contínuo interagindo com a interface ou modo de depuração
 - nas chamadas de subrotina (comando CALL) a única informação salva em registrados será o PC onde a pilha para isto não precisa ser maior que 5 palavras
 - end direto - recebe o endereço onde está o valor 
 - end indireto - recebe o endereco e dentro desse endereço tem outro endereço da onde está o valor 
