@@ -2,6 +2,8 @@
 
 Aqui serão descritas todas as normas definidas pelo grupo para o desenvolvimento do trabalho e também as informações a respeito das entregas e do funcionamento da máquina virtual. Conforme o andamento do trabalho, seguiremos documentando tudo por aqui.
 
-Sinta-se livre para navegar pelas abas à direita e entender melhor o processo do desenvolvimento como um todo!
+Sinta-se livre para navegar pelas abas:
+- [Regras do Repositório](https://github.com/guivahl/programacao-de-sistemas/wiki/Add-Features#regras-do-reposit%C3%B3rio)
+- [Anotações de Aula](https://github.com/guivahl/programacao-de-sistemas/wiki/Anota%C3%A7%C3%B5es)
 
  
