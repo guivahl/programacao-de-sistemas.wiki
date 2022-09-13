@@ -1,0 +1,1 @@
+Neste projeto utilizaremos como base para formatação dos arquivos .java o [modelo desenvolvido pelo google.](https://google.github.io/styleguide/javaguide.html)
