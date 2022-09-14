@@ -33,8 +33,8 @@ Para realizar a formatação basta utilizar o comando Ctrl + Shift + I ou então
 - Formatação automática ao salvar
 Para fazer com que o editor formate automaticamente o arquivo ao salvar o mesmo, basta adicionar o trecho de código descrito a seguir ou no arquivo de configurações de usuário geral ou no arquivo "settings.json", ambos descritos anteriormente.
 `"[java]": {
-        "editor.formatOnSave": true
-    }`
+"editor.formatOnSave": true
+}`
 
 ***
 
