@@ -38,7 +38,7 @@ Para fazer com que o editor formate automaticamente o arquivo ao salvar o mesmo,
 
 ***
 # Aplicando a formatação no Intellij Idea Community version
-Para aplicar a formatação no Intellij, basta instalar o plugin próprio da formatação que iremos utilizar, assim como descrito nesta (postagem)(https://stackoverflow.com/questions/42979700/how-to-configure-google-java-code-formatter-in-intellij-idea-17) no site Stack Overflow.
+Para aplicar a formatação no Intellij, basta instalar o plugin próprio da formatação que iremos utilizar, assim como descrito nesta [postagem](https://stackoverflow.com/questions/42979700/how-to-configure-google-java-code-formatter-in-intellij-idea-17) no site Stack Overflow.
 
 - Navegue até a aba "File" e logo após clique em "Settings"
 ![image](https://user-images.githubusercontent.com/58444261/190151089-fe77b9e5-0201-436a-9293-badb3bd1e96e.png)
