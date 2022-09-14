@@ -37,6 +37,27 @@ Para fazer com que o editor formate automaticamente o arquivo ao salvar o mesmo,
 }`
 
 ***
+# Aplicando a formatação no Intellij Idea Community version
+Para aplicar a formatação no Intellij, basta instalar o plugin próprio da formatação que iremos utilizar, assim como descrito nesta (postagem)(https://stackoverflow.com/questions/42979700/how-to-configure-google-java-code-formatter-in-intellij-idea-17) no site Stack Overflow.
+
+- Navegue até a aba "File" e logo após clique em "Settings"
+![image](https://user-images.githubusercontent.com/58444261/190151089-fe77b9e5-0201-436a-9293-badb3bd1e96e.png)
+
+- Na nova janela que abriu clique em "Plugins"
+![Captura de tela de 2022-09-14 09-17-55](https://user-images.githubusercontent.com/58444261/190151467-9eb1e45d-0c1c-470d-aae4-f89d1a615a79.png)
+
+-- Alternativamente é possível utilizar o comando Ctrl + Shift + A, digitar "plugins" e selecionar a primeira opção que aparecer
+
+- Na tela do marketplace dos plugins, procure por "google-java-format" na aba de busca e clique em "install" logo ao lado do plugin condizente com o nome buscado
+
+- Reinicie o Intellij
+
+- Após a reinicialização, vá em File -> Settings novamente e clique em "google-java-format Settings"
+
+- Garanta que a caixa ao lado de "Enable google-java-format" esteja selecionada e logo após clique em "OK" no canto inferior direito da janela
+![Captura de tela de 2022-09-14 09-23-28](https://user-images.githubusercontent.com/58444261/190152967-ac2c20be-c044-486b-ac04-bcf19f865bd8.png)
 
 
-[Temporário](https://stackoverflow.com/questions/42979700/how-to-configure-google-java-code-formatter-in-intellij-idea-17)
+Assim a IDE deverá estar apropriadamente configurada para a formatação automática dos arquivos de acordo com o modelo escolhido para o projeto
+
+***
