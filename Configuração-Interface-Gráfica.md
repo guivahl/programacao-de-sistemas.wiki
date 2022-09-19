@@ -103,3 +103,43 @@ Segue uma lista com elementos básicos para você criar. E <a href="https://www.
     <td>JRadioButton</td>
   </tr>
 </table>
+
+### Configurando elementos
+
+As cores são importadas da biblioteca `java.awt`
+```java
+import java.awt.Color;
+```
+
+E devem ser setadas usando os valores desse ENUM Colors
+```java
+compoent.setBackground(Color.BLACK);
+compoent.setForeground(Color.RED);
+```
+
+### Exemplo
+
+Criando um botão
+
+```java
+import javax.swing.*; 
+import java.awt.Color;  
+
+public class ButtonExample {  
+public static void main(String[] args) {  
+    JFrame f=new JFrame("Button Example");  
+
+    JButton bnt=new JButton("Click Here");  
+    bnt.setBounds(50,100,95,30);
+    bnt.setBackground(Color.BLACK);
+    bnt.setForeground(Color.GRAY);
+    bnt.setOpaque(true);
+    bnt.setText("Click Here");
+
+    f.add(bnt);  
+    f.setSize(400,400);  
+    f.setLayout(null);  
+    f.setVisible(true);   
+}  
+}  
+```
